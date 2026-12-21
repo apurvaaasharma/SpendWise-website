@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SpendWise - Home</title>
+
+    <style>
+        body {
+            background-color: #101816;
+            color: white;
+            font-family: Arial;
+            margin: 0;
+        }
+
+        header {
+            background-color: #17251f;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 2px solid #00e6a0;
+        }
+
+        header h1 {
+            color: #00e6a0;
+        }
+
+        nav {
+            background-color: #1c2b25;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        nav a:hover {
+            color: #00e6a0;
+        }
+
+        .welcome {
+            background-color: #1b3028;
+            margin: 25px;
+            padding: 30px;
+            text-align: center;
+            border-radius: 12px;
+        }
+
+        .welcome h2 {
+            color: #00e6a0;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #1c2923;
+            width: 200px;
+            margin: 12px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #315343;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            color: #b5c9c0;
+        }
+
+        .card h2 {
+            color: #00e6a0;
+        }
+
+        .section {
+            background-color: #1c2923;
+            margin: 25px;
+            padding: 22px;
+            border: 1px solid #315343;
+            border-radius: 12px;
+        }
+
+        .section h2 {
+            color: #00e6a0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 13px;
+            text-align: left;
+            border-bottom: 1px solid #35483e;
+        }
+
+        th {
+            background-color: #263d31;
+            color: #00e6a0;
+        }
+
+        .income {
+            color: #00e6a0;
+        }
+
+        .expense {
+            color: #ff7777;
+        }
+
+        footer {
+            background-color: #17251f;
+            color: #a9c5b7;
+            text-align: center;
+            padding: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>SpendWise</h1>
+        <p>Manage Your Money Smartly</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="income.html">Income</a>
+        <a href="expenses.html">Expenses</a>
+        <a href="budget.html">Budget</a>
+        <a href="tips.html">Tips</a>
+    </nav>
+
+    <div class="welcome">
+        <h2>Welcome to SpendWise!</h2>
+        <p>Track your income, expenses and savings in one place.</p>
+    </div>
+
+    <h2 style="text-align:center;color:#00e6a0;">
+        Your Financial Overview
+    </h2>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Total Balance</h3>
+            <h2>₹48,250</h2>
+            <p>Available Balance</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Income</h3>
+            <h2>₹65,000</h2>
+            <p>This Month</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Expenses</h3>
+            <h2>₹16,750</h2>
+            <p>This Month</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Savings</h3>
+            <h2>₹12,000</h2>
+            <p>Saved Money</p>
+        </div>
+
+    </div>
+
+    <div class="section">
+
+        <h2>Recent Transactions</h2>
+
+        <table>
+            <tr>
+                <th>Date</th>
+                <th>Description</th>
+                <th>Category</th>
+                <th>Amount</th>
+            </tr>
+
+            <tr>
+                <td>01 Dec 2026</td>
+                <td>Monthly Salary</td>
+                <td>Income</td>
+                <td class="income">+₹65,000</td>
+            </tr>
+
+            <tr>
+                <td>03 Dec 2026</td>
+                <td>Groceries</td>
+                <td>Food</td>
+                <td class="expense">-₹2,500</td>
+            </tr>
+
+            <tr>
+                <td>05 Dec 2026</td>
+                <td>Shopping</td>
+                <td>Personal</td>
+                <td class="expense">-₹3,000</td>
+            </tr>
+
+            <tr>
+                <td>07 Dec 2026</td>
+                <td>Electricity Bill</td>
+                <td>Bills</td>
+                <td class="expense">-₹1,500</td>
+            </tr>
+        </table>
+
+    </div>
+
+    <footer>
+        <p>© 2026 SpendWise | Manage Money, Save Better</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SpendWise - Budget</title>
+
+    <style>
+        body {
+            background-color: #101816;
+            color: white;
+            font-family: Arial;
+            margin: 0;
+        }
+
+        header {
+            background-color: #17251f;
+            text-align: center;
+            padding: 20px;
+            border-bottom: 2px solid #00e6a0;
+        }
+
+        header h1 { color: #00e6a0; }
+
+        nav {
+            background-color: #1c2b25;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        nav a:hover { color: #00e6a0; }
+
+        .welcome {
+            background-color: #1b3028;
+            margin: 25px;
+            padding: 30px;
+            text-align: center;
+            border-radius: 12px;
+        }
+
+        .welcome h2, .section h2 { color: #00e6a0; }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #1c2923;
+            width: 200px;
+            margin: 12px;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #315343;
+            border-radius: 12px;
+        }
+
+        .card h2 { color: #00e6a0; }
+
+        .section {
+            background-color: #1c2923;
+            margin: 25px;
+            padding: 22px;
+            border: 1px solid #315343;
+            border-radius: 12px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 13px;
+            text-align: left;
+            border-bottom: 1px solid #35483e;
+        }
+
+        th {
+            background-color: #263d31;
+            color: #00e6a0;
+        }
+
+        .income { color: #00e6a0; }
+
+        footer {
+            background-color: #17251f;
+            color: #a9c5b7;
+            text-align: center;
+            padding: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>SpendWise</h1>
+        <p>Manage Your Money Smartly</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="income.html">Income</a>
+        <a href="expenses.html">Expenses</a>
+        <a href="budget.html">Budget</a>
+        <a href="tips.html">Tips</a>
+    </nav>
+
+    <div class="welcome">
+        <h2>Plan Your Monthly Budget</h2>
+        <p>Set spending limits and manage your money wisely.</p>
+    </div>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Total Budget</h3>
+            <h2>₹25,000</h2>
+        </div>
+
+        <div class="card">
+            <h3>Amount Spent</h3>
+            <h2>₹16,750</h2>
+        </div>
+
+        <div class="card">
+            <h3>Remaining</h3>
+            <h2>₹8,250</h2>
+        </div>
+
+    </div>
+
+    <div class="section">
+
+        <h2>Monthly Budget Details</h2>
+
+        <table>
+            <tr>
+                <th>Category</th>
+                <th>Budget Limit</th>
+                <th>Amount Spent</th>
+                <th>Remaining</th>
+            </tr>
+
+            <tr>
+                <td>Food</td>
+                <td>₹7,000</td>
+                <td>₹5,200</td>
+                <td class="income">₹1,800</td>
+            </tr>
+
+            <tr>
+                <td>Shopping</td>
+                <td>₹5,000</td>
+                <td>₹3,800</td>
+                <td class="income">₹1,200</td>
+            </tr>
+
+            <tr>
+                <td>Transport</td>
+                <td>₹4,000</td>
+                <td>₹2,400</td>
+                <td class="income">₹1,600</td>
+            </tr>
+
+            <tr>
+                <td>Entertainment</td>
+                <td>₹2,000</td>
+                <td>₹1,350</td>
+                <td class="income">₹650</td>
+            </tr>
+        </table>
+
+    </div>
+
+    <div class="section">
+
+        <h2>Budget Tips</h2>
+
+        <p>1. Make a monthly spending plan.</p>
+        <p>2. Avoid unnecessary shopping.</p>
+        <p>3. Save some money every month.</p>
+        <p>4. Check your expenses regularly.</p>
+
+    </div>
+
+    <footer>
+        <p>© 2026 SpendWise | Manage Money, Save Better</p>
+    </footer>
+
+</body>
+</html>
